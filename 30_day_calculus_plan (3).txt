@@ -1,0 +1,33 @@
+BEGINNER LEVEL (Score: 0)
+
+Day 1: Basics of Functions
+Day 2: Graphing simple functions
+Day 3: Domain and Range
+Day 4: Increasing/Decreasing functions
+Day 5: Real-life function examples
+
+Day 6: Introduction to Limits
+Day 7: Basic limit rules
+Day 8: One-sided limits
+Day 9: Limits using graphs
+Day 10: Practice problems
+
+Day 11: What is a derivative?
+Day 12: Slope interpretation
+Day 13: Derivative rules intro
+Day 14: Tangent line basics
+Day 15: Simple derivative practice
+
+Day 16: Problems on derivative basics
+Day 17: Difference quotient
+Day 18: Derivatives in motion
+Day 19: Basic word problems
+Day 20: Mixed practice
+
+Day 21: Introduction to integrals
+Day 22: Area under curves
+Day 23: Riemann sums
+Day 24: Basic integrals
+Day 25: Integral practice
+
+Day 26-30: Mini hands-on project: “Use Calculus to Explain Real-Life Motion”
